@@ -5,11 +5,11 @@ a{color:#007aff;text-decoration:none}
 a:hover{text-decoration:underline}
 header{position:sticky;top:0;z-index:50;background:rgba(249,249,249,.85);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);border-bottom:.5px solid rgba(60,60,67,.18)}
 .wrap{max-width:720px;margin:0 auto;padding:0 20px}
-header .wrap{height:58px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+header .wrap{max-width:960px;height:58px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .logo{font-weight:700;font-size:1.15rem;color:#1c1c1e;letter-spacing:-.02em}
 .logo:hover{text-decoration:none}
-nav{display:flex;flex-wrap:wrap;gap:2px 18px}
-nav a{color:#3a3a3c;font-size:.92rem;font-weight:500;padding:4px 0}
+nav{display:flex;flex-wrap:wrap;gap:2px 14px}
+nav a{color:#3a3a3c;font-size:.9rem;font-weight:500;padding:4px 0}
 nav a:hover{color:#1c1c1e;text-decoration:none}
 nav a.active{color:#007aff}
 main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
